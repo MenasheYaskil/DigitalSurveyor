@@ -1,0 +1,56 @@
+{
+  "claim_id": "1ae55627-77a8-4c0a-8de0-3439060758fc",
+  "external_id": "CLM-0DFFF6D9",
+  "token": "786d6dd6-8cd0-4bb9-89bd-7a4bf9625a65",
+  "policy_holder_name": "פלגג",
+  "property_address": "גג 2 חמש",
+  "deductible_amount": 1500.0,
+  "status": "DRAFT",
+  "created_at": "2026-01-10T02:27:19.806477+00:00",
+  "triage_data": {
+    "water_status": "fixed",
+    "occupancy": "occupied",
+    "ownership": "owner",
+    "renovation": "no",
+    "technical_source": "pipe",
+    "neighbor_info": null,
+    "incident_date": "2026-01-07",
+    "agreed_to_terms": true,
+    "updated_at": "2026-01-10T02:28:20.086700"
+  },
+  "media_files": [
+    {
+      "media_id": "5fcecf63-8fdb-4896-a966-40df6b005a7d",
+      "type": "VIDEO",
+      "filename": "video.mp4",
+      "url": "/uploads/1ae55627-77a8-4c0a-8de0-3439060758fc/video.mp4",
+      "uploaded_at": "2026-01-10T02:28:20.187870",
+      "metadata": {
+        "timestamp": 1768012065478,
+        "system": "DigitalSurveyor AI v2.1"
+      }
+    },
+    {
+      "media_id": "5793314f-f32d-4062-bf3c-de056b81325f",
+      "type": "IMAGE_WIDE",
+      "filename": "image_wide.jpg",
+      "url": "/uploads/1ae55627-77a8-4c0a-8de0-3439060758fc/image_wide.jpg",
+      "uploaded_at": "2026-01-10T02:28:20.281226",
+      "metadata": {
+        "timestamp": 1768012068250,
+        "system": "DigitalSurveyor AI v2.1"
+      }
+    },
+    {
+      "media_id": "87182164-228d-4123-ac57-6d24643fa84b",
+      "type": "DOCUMENT",
+      "filename": "document.pdf",
+      "url": "/uploads/1ae55627-77a8-4c0a-8de0-3439060758fc/document.pdf",
+      "uploaded_at": "2026-01-10T02:28:20.324183",
+      "metadata": {
+        "timestamp": 1768012096586,
+        "system": "DigitalSurveyor AI v2.1"
+      }
+    }
+  ]
+}

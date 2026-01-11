@@ -1,0 +1,12 @@
+[project]
+name = "server"
+version = "0.1.0"
+description = "DigitalSurveyor Backend"
+dependencies = [
+    "fastapi",
+    "uvicorn",
+    "opencv-python-headless",
+    "numpy",
+    "pydantic",
+    "python-multipart"
+]

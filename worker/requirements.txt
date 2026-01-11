@@ -1,0 +1,15 @@
+# Celery for distributed task queue
+celery[redis]==5.3.4
+redis==5.0.1
+
+# AI/ML Libraries
+opencv-python==4.9.0.80
+pillow==10.2.0
+numpy==1.26.3
+
+# Database connectivity (shared with server)
+sqlalchemy[asyncio]==2.0.25
+asyncpg==0.29.0
+
+# Utilities
+python-dotenv==1.0.0

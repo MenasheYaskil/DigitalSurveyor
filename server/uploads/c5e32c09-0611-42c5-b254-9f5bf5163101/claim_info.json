@@ -1,0 +1,56 @@
+{
+  "claim_id": "c5e32c09-0611-42c5-b254-9f5bf5163101",
+  "external_id": "CLM-D8A3DDDE",
+  "token": "c9e4e381-53ff-4219-a7e6-8776aa5f17c5",
+  "policy_holder_name": "שלום",
+  "property_address": "כל ישראל5",
+  "deductible_amount": 1500.0,
+  "status": "DRAFT",
+  "created_at": "2026-01-10T01:49:14.944857+00:00",
+  "triage_data": {
+    "water_status": "fixed",
+    "occupancy": "occupied",
+    "ownership": "owner",
+    "renovation": "no",
+    "technical_source": "pipe",
+    "neighbor_info": null,
+    "incident_date": "2026-01-05",
+    "agreed_to_terms": true,
+    "updated_at": "2026-01-10T01:49:54.976847"
+  },
+  "media_files": [
+    {
+      "media_id": "632064e0-7dfa-4cf6-8b50-c5f246d44179",
+      "type": "VIDEO",
+      "filename": "video.mp4",
+      "url": "/uploads/c5e32c09-0611-42c5-b254-9f5bf5163101/video.mp4",
+      "uploaded_at": "2026-01-10T01:49:55.337320",
+      "metadata": {
+        "timestamp": 1768009781518,
+        "system": "DigitalSurveyor AI v2.1"
+      }
+    },
+    {
+      "media_id": "b0199da3-12ec-4ea8-8245-e31a41772a8a",
+      "type": "IMAGE_WIDE",
+      "filename": "image_wide.jpg",
+      "url": "/uploads/c5e32c09-0611-42c5-b254-9f5bf5163101/image_wide.jpg",
+      "uploaded_at": "2026-01-10T01:49:55.415993",
+      "metadata": {
+        "timestamp": 1768009784567,
+        "system": "DigitalSurveyor AI v2.1"
+      }
+    },
+    {
+      "media_id": "ebf320a9-ff59-4b64-acde-6fa10d11aa58",
+      "type": "DOCUMENT",
+      "filename": "document.jpg",
+      "url": "/uploads/c5e32c09-0611-42c5-b254-9f5bf5163101/document.jpg",
+      "uploaded_at": "2026-01-10T01:49:55.491806",
+      "metadata": {
+        "timestamp": 1768009791448,
+        "system": "DigitalSurveyor AI v2.1"
+      }
+    }
+  ]
+}
