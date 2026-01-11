@@ -2,6 +2,7 @@
 .gemini/
 .agent/
 .vscode/
+server/uploads/
 
 # Python
 __pycache__/
