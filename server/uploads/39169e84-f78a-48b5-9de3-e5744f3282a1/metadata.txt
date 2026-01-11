@@ -1,2 +1,0 @@
-gps_coords=34.0522,-118.2437
-token=993d8873-98ca-4404-842b-ffeafe03a6ec
